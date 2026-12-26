@@ -15,8 +15,9 @@
 
   <p>
     <a href="#下载最新版"><b>⬇️ 下载最新版</b></a> ·
-    <a href="#v163-更新说明对比-v162"><b>✨ v1.6.3 更新说明</b></a> ·
+    <a href="#v170-更新说明对比-v163"><b>✨ v1.7.0 更新说明</b></a> ·
     <a href="使用教程.md"><b>📖 图文使用教程</b></a> ·
+    <a href="#效果试听"><b>🎧 效果试听</b></a> ·
     <a href="#界面展示"><b>🖼️ 界面展示</b></a> ·
     <a href="https://gitee.com/SummerXZ/asmrtranslator-plugin"><b>🧩 本地插件下载</b></a> ·
     <a href="#常见问题"><b>❓ 常见问题</b></a>
@@ -42,33 +43,38 @@
 
 | 版本 | 安装包 | 大小 | 发布日期 | 下载 |
 | --- | --- | --- | --- | --- |
-| **v1.6.3** | `ASMRTranslator.Studio_1.6.3_x64-setup.exe` | 约 128.24 MiB | 2026-11-26（北京时间） | [下载安装包](https://github.com/wanasummer/ASMRTranslator-bin/releases/download/v1.6.3/ASMRTranslator.Studio_1.6.3_x64-setup.exe) |
+| **v1.7.0** | `ASMRTranslator.Studio_1.7.0_x64-setup.exe` | 约 126.73 MiB | 2026-12-25（北京时间） | [下载安装包](https://github.com/wanasummer/ASMRTranslator-bin/releases/download/v1.7.0/ASMRTranslator.Studio_1.7.0_x64-setup.exe) |
 
-[查看 v1.6.3 发布页](https://github.com/wanasummer/ASMRTranslator-bin/releases/tag/v1.6.3) · [下载校验文件](https://github.com/wanasummer/ASMRTranslator-bin/releases/download/v1.6.3/ASMRTranslator.Studio_1.6.3_x64-setup.exe.sha256)
+[查看 v1.7.0 发布页](https://github.com/wanasummer/ASMRTranslator-bin/releases/tag/v1.7.0) · [下载校验文件](https://github.com/wanasummer/ASMRTranslator-bin/releases/download/v1.7.0/ASMRTranslator.Studio_1.7.0_x64-setup.exe.sha256)
 
 SHA-256：
 
 ```text
-0D4A5126B0FD3DEC0E4A3EB09B2369DAEB17B1366E9B1E04B3D8CF4FDCF6AEEC
+D1CA9E882CAD3BC4608687F731A45276CCDCE1DA96F025BB7A9DCBE66895336D
 ```
 
 > 当前安装包尚未进行代码签名。Windows SmartScreen 可能显示“未知发布者”，请核对文件名和 SHA-256 后再运行。
 
 ---
 
-## v1.6.3 更新说明（对比 v1.6.2）
+## v1.7.0 更新说明（对比 v1.6.3）
 
 ### 新功能与体验改进
 
-- **自动清理过期编排缓存**：重新编排或完成任务后，自动清理过期的历史编排临时文件，减少不必要的磁盘空间占用。
-- **结果页字幕预览弹窗优化**：重新设计结果页字幕预览弹窗样式，使其与整体界面主题风格更加统一。
-- **双时间轴预览体验改进**：编排工作台支持从当前选中片段位置开始预览双时间轴总览。
+- **全新多格式导出中心与项目封面管理**：原「输出结果」升级为「导出中心」，支持批量勾选音轨并自由选择 **MP3 / FLAC / WAV / M4A** 输出格式与码率，支持查看导出进度、随时取消导出与状态变更提示，并可在页面内上传、预览或移除项目封面（自动嵌入支持的音频格式）。
+- **翻译后手动核对字幕**：在设置页「识别与实验功能」新增「翻译后手动核对字幕」开关（默认关闭）。开启后，任务完成识别与翻译会暂停为待核对状态，可在核对窗口逐句编辑、删除、撤销、悬停查看日文原文、按 `Q`/`E` 切换音频或调用 AI 单条/全局优化，确认后再整批继续配音；任务队列新增待核对与未完成历史任务的悬停单条移出及全局清理已完成记录。
+- **台本校对与多引擎 ASR 联合校对**：项目页支持为每条音频单独绑定日语台本（`.txt` / `.md` / `.docx`），工作台支持同时多选多个已验证的 ASR 引擎（1 个主引擎 + 多个校对引擎），结合台本上下文与多引擎结果联合校对翻译。
+- **音频编排新增选区重识别与自动保存**：编排工作台支持点击「重新识别语音」对当前原声选区重新识别并按需翻译，编排调整改为自动保存；跳过配音保留原声的片段新增 `SKIP` 徽章并回退展示日语原文。
+- **自定义翻译 Prompt 与日语字幕直出**：设置页新增「翻译 Prompt」配置弹窗，支持常用预设、自定义要求及「添加 Fish Audio 情绪标签」等快捷推荐；关闭「自动翻译」后可直接生成并导出日语字幕。
+- **内置交互式帮助中心**：窗口标题栏新增「帮助中心」入口，内置处理流程、基础使用、进阶推荐配置、开发者设置与音频编排交互式演示教学。
+- **无损处理选项与识别断句增强**：设置页原「导出高音质」升级为「处理过程不压缩音频质量」；增强日语识别中文幻听自动校准与超长语音动态切分，提升长段识别与分句准确度。
 
 ### 修复与稳定性改进
 
-- **修复一键导出缺少字幕文件**：修复一键导出时默认导出目录未同步输出 `.vtt` 字幕文件的问题，并改善导出目录缺失时的记录恢复。
-- **修复双时间轴播放与时长异常**：修复编排工作台「保留原声」双时间轴播放进度错位、播放进入空白间隔未静音以及时间轴总时长未保存的问题。
-- **修复拖动采样时总览未同步**：修复在编排工作台拖动采样片段时，双时间轴总览未能实时联动更新的问题。
+- **修复潜意识同传与跟随模式截断及淡化异常**：修复「跟随原声」与「跟随翻译」模式下的延迟对齐、连续对白截断后尾声淡出丢失、混响尾音截断与重叠问题，并统一「尾声淡化 / 虚拟淡化」在双模式下的行为与显示。
+- **修复 Fun-ASR 批量串位与多引擎校对异常**：修复 Fun-ASR 批量识别偶发跨片段错位的问题；过滤参考引擎仅含标点或省略号的无效回退结果，避免将舔耳、亲吻等动作拟声词翻译为旁白说明并误配音；改善多子句分块校对恢复时的合并一致性，减少相邻译文重复与漏翻。
+- **修复句末断句与任务取消/重跑稳定性**：修复独立英文句号（`.`）及零间隙停顿处断句不准确的问题；修复音频渲染期间取消任务响应、总进度回退、日志换行对齐以及重新处理时旧缓存残留导致的异常。
+- **修复界面布局与本地插件检测问题**：修复窄屏下音频来源卡片按钮溢出、导出中心空状态按钮对齐异常，以及部分本机插件健康检测连接失败的问题。
 
 ---
 
@@ -102,7 +108,36 @@ SHA-256：
 3. 若无现成字幕，在设置页配置 ASR 语音识别与文字大模型翻译接口。
 4. 默认仅生成中文字幕；如需中文配音，在工作台选择 TTS 引擎、音色与听感模式。
 5. 将音频加入任务队列并启动处理，可在任务中心实时查看进度与日志；需要精修时可进入编排工作台逐句试听调整。
-6. 完成后在结果页预览字幕与音频，或使用一键导出批量输出 MP3 与 WebVTT 字幕。
+6. 完成后进入导出中心预览字幕、选择输出格式与码率（支持 MP3 / FLAC / WAV / M4A）并批量导出成品与 WebVTT 字幕。
+
+---
+
+## 效果试听
+
+以下为两段 **10–30 秒** 的实际生成效果节选（潜意识同传模式，保留原声并叠加中文轻语），点击下方播放器即可直接试听：
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="50%" align="left">广播剧 · 《如电影那样的二人早晨》节选（约 26.6 秒）<br><sub>UVR 人声分离 + DeepSeek ASR &amp; 千问双 ASR 联合校对 + Fish Audio · <a href="assets/samples/demo-drama-uvr-dual-asr-fish.mp3">下载 MP3</a></sub></th>
+      <th width="50%" align="left">艾姆登 ASMR · 《二人のエムデンの両耳安眠誘導》节选（约 29.6 秒）<br><sub>已有字幕 + 纯 Fish Audio · <a href="assets/samples/demo-emden-subtitle-fish.mp3">下载 MP3</a></sub></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/e8e9bb38-1a66-4c11-8b4c-b2384a39e78d
+
+</td>
+      <td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/39746ba5-4d0c-4cc7-a9fc-8aa6bdb349bb
+
+</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -136,7 +171,7 @@ SHA-256：
     <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/12-tasks.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/12-tasks.png" alt="任务队列与插件日志" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">任务队列与插件日志</p></td>
   </tr>
   <tr style="border: 0; background: transparent;">
-    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/13-results.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/13-results.png" alt="输出结果与文件" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">输出结果与文件</p></td>
+    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/13-results.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/13-results.png" alt="多格式导出中心与封面管理" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">多格式导出中心与封面管理</p></td>
     <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/17-arrangement-dual-timeline.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/17-arrangement-dual-timeline.png" alt="音频编排与保留原声双时间轴" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">音频编排与保留原声双时间轴</p></td>
   </tr>
   <tr style="border: 0; background: transparent;">
@@ -144,12 +179,20 @@ SHA-256：
     <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/19-arrangement-global-optimize.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/19-arrangement-global-optimize.png" alt="指令式全局字幕优化" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">指令式全局字幕优化</p></td>
   </tr>
   <tr style="border: 0; background: transparent;">
-    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/14-plugin-catalog.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/14-plugin-catalog.png" alt="六款插件一览" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">六款插件一览</p></td>
-    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/15-plugin-install.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/15-plugin-install.png" alt="插件下载安装" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">插件下载安装</p></td>
+    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/20-subtitle-review.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/20-subtitle-review.png" alt="翻译后手动核对字幕" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">翻译后手动核对字幕</p></td>
+    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/21-script-dialog.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/21-script-dialog.png" alt="日语台本校对" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">日语台本校对</p></td>
   </tr>
   <tr style="border: 0; background: transparent;">
+    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/22-multi-asr-studio.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/22-multi-asr-studio.png" alt="多引擎 ASR 联合校对" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">多引擎 ASR 联合校对</p></td>
+    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/23-translation-prompt.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/23-translation-prompt.png" alt="自定义翻译 Prompt 与情绪标签" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">自定义翻译 Prompt 与情绪标签</p></td>
+  </tr>
+  <tr style="border: 0; background: transparent;">
+    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/24-help-center.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/24-help-center.png" alt="内置交互式帮助中心" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">内置交互式帮助中心</p></td>
+    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/14-plugin-catalog.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/14-plugin-catalog.png" alt="六款插件一览" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">六款插件一览</p></td>
+  </tr>
+  <tr style="border: 0; background: transparent;">
+    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/15-plugin-install.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/15-plugin-install.png" alt="插件下载安装" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">插件下载安装</p></td>
     <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"><a href="assets/tutorial/16-plugin-launch.png" style="display: block; position: relative; aspect-ratio: 8 / 5; box-sizing: border-box; border: 1px solid #d0d7de; padding: 6px; overflow: hidden;"><img src="assets/tutorial/16-plugin-launch.png" alt="插件启动参数" width="100%" style="display: block; position: absolute; top: 6px; left: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; margin: 0; border: 0;" /></a><p style="font-size: 12px; line-height: 1.5; text-align: center; margin: 4px 0 8px;">插件启动参数</p></td>
-    <td width="50%" align="center" style="border: 0; padding: 0; vertical-align: top;"></td>
   </tr>
 </table>
 
@@ -210,7 +253,7 @@ SHA-256：
 
 ### 输出文件在哪里？
 
-转换成功后可在结果页直接预览字幕并打开产物文件；每段音频的生成产物位于项目 `generated/` 目录下，也可通过一键导出集中整理最终 MP3 与字幕。
+转换成功后可在导出中心直接预览字幕、按所选格式（MP3 / FLAC / WAV / M4A）批量导出成品与 WebVTT 字幕，并点击打开导出目录查看；每段音频的生成产物位于项目 `generated/` 目录下。
 
 ### 同一项目能处理多个音频吗？
 
@@ -230,6 +273,7 @@ SHA-256：
 
 | 版本 | 日期 | 说明 |
 | --- | --- | --- |
+| **v1.7.0** | 2026-12-25 | 升级多格式导出中心（MP3 / FLAC / WAV / M4A、码率选择与项目封面管理）；新增翻译后手动核对字幕、日语台本校对与多引擎 ASR 联合校对、编排选区重识别与自动保存、自定义翻译 Prompt 与情绪标签推荐、内置交互式帮助中心、处理过程不压缩音频质量及日语识别幻听校准与超长段切分增强；修复潜意识同传与跟随模式截断/淡化、Fun-ASR 批量串位、动作拟声词误译、句末断句及取消/重跑缓存等问题 |
 | **v1.6.3** | 2026-11-26 | 修复编排工作台双时间轴播放对齐、空白间隔静音、拖动采样总览同步与总时长保存问题；修复一键导出默认目录缺少 `.vtt` 字幕文件的问题；优化结果页字幕预览弹窗样式，并支持自动清理过期编排缓存 |
 | **v1.6.2** | 2026-11-23 | 紧急修复 v1.6.1 打包环境下最终音频合并与变速找不到内置 ffmpeg（`AUDIO_JOIN_FAILED`）的问题；新增内置音频工具路径进程内存缓存与打包净室自动化验收 |
 | **v1.6.1** | 2026-11-22 | 新增 DeepSeek ASR 语音识别引擎；Fish Audio 新增 `drama-3` 高表现力模型及费率标识；修复设置页服务连接模式持久化问题（存在打包后音频合并缺陷，请使用 v1.6.2） |
