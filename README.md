@@ -119,8 +119,8 @@ D1CA9E882CAD3BC4608687F731A45276CCDCE1DA96F025BB7A9DCBE66895336D
 <table width="100%">
   <thead>
     <tr>
-      <th width="50%" align="left">广播剧 · 《如电影那样的二人早晨》节选（约 26.6 秒）<br><sub>UVR 人声分离 + DeepSeek ASR &amp; 千问双 ASR 联合校对 + Fish Audio </sub></th>
-      <th width="50%" align="left">ASMR · 《二人のエムデンの両耳安眠誘導》节选（约 29.6 秒）<br><sub>已有字幕 + 纯 Fish Audio </sub></th>
+      <th width="50%" align="left">广播剧 · 《如电影那样的二人早晨》节选<br><sub>UVR 人声分离 + DeepSeek ASR &amp; 千问双 ASR 联合校对 + Fish Audio </sub></th>
+      <th width="50%" align="left">ASMR · 《二人のエムデンの両耳安眠誘導》节选<br><sub>已有字幕 + 纯 Fish Audio </sub></th>
     </tr>
   </thead>
   <tbody>
