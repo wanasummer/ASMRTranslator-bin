@@ -127,12 +127,12 @@ D1CA9E882CAD3BC4608687F731A45276CCDCE1DA96F025BB7A9DCBE66895336D
     <tr>
       <td width="50%" valign="top">
 
-https://github.com/user-attachments/assets/e8e9bb38-1a66-4c11-8b4c-b2384a39e78d
+https://github.com/user-attachments/assets/02ee35f7-b3fa-4c5b-9253-766c9f3179e6
 
 </td>
       <td width="50%" valign="top">
 
-https://github.com/user-attachments/assets/39746ba5-4d0c-4cc7-a9fc-8aa6bdb349bb
+https://github.com/user-attachments/assets/87b636e9-712c-464d-bde2-f3d8bae8533d
 
 </td>
     </tr>
